@@ -1,0 +1,15 @@
+alias: Fieldwatch plate seen
+mode: queued
+trigger:
+  - platform: event
+    event_type: fieldwatch_plate_read
+condition:
+  - condition: template
+    value_template: "{{ trigger.event.data.backfill is not true }}"
+action:
+  - service: notify.mobile_app_your_phone
+    data:
+      title: "Plate {{ trigger.event.data.plate }}"
+      message: >
+        {{ trigger.event.data.message or trigger.event.data.dvla_summary or 'Sighting' }}
+        ({{ trigger.event.data.camera_name or trigger.event.data.camera_id }})

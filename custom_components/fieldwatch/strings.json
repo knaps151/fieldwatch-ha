@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Fieldwatch",
+        "description": "Enter the LAN URL of your Fieldwatch instance (for example http://192.168.1.50:8080).",
+        "data": {
+          "base_url": "Fieldwatch URL",
+          "scan_interval": "Poll interval (seconds)",
+          "name": "Name"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Fieldwatch",
+        "data": {
+          "base_url": "Fieldwatch URL",
+          "scan_interval": "Poll interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach Fieldwatch — check the URL and that the API is running.",
+      "invalid_response": "Fieldwatch responded but /api/v1/ha/state looked wrong (upgrade Fieldwatch).",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This Fieldwatch URL is already configured",
+      "reconfigure_successful": "Reconfigured"
+    }
+  }
+}
