@@ -1,6 +1,6 @@
 # Fieldwatch for Home Assistant
 
-Custom integration that connects [Fieldwatch](https://github.com/jonoclark/fieldwatch) (local parking vision) to Home Assistant.
+Custom integration that connects [Fieldwatch](https://github.com/knaps151/fieldwatch) (local parking vision) to Home Assistant.
 
 **Requires Fieldwatch ≥ 0.1.4** with `GET /api/v1/ha/state`.
 
